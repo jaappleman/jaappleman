@@ -25,4 +25,4 @@ Here are some ideas to get you started:
   <img src="koi/koi.gif" width="256" alt="My GitHub koi" />
 </p>
 
-Each color on the koi fish represents a coding language: Pink is C++, red is html, blue is TypeScript, purple is CSS.
+Each color on the koi fish represents a coding language I have committed and pushed changes in: Pink is C++, red is html, blue is TypeScript, purple is CSS.
